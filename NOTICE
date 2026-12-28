@@ -1,0 +1,9 @@
+NOTICE
+
+本仓库仅包含自研源代码与协议文档，不包含：
+  - 任何账号参数、Cookies、kps/ut/mt 等凭证；
+  - UC 浏览器 APK、libsgmainso/libsgmain 等第三方二进制；
+  - 对第三方 APK 的反编译产物、H5 源码或真机抓包数据。
+
+运行所需的 UC APK 及相关 native 库请使用者自行从合法渠道获取，并用
+scripts/prepare_apk.py 在本地提取。unidbg 等依赖遵循其各自的开源许可证。
