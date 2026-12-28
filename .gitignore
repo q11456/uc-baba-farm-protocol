@@ -1,0 +1,20 @@
+# third-party binaries / extracted assets (bring your own UC APK)
+sg_local/lib/*.so
+sg_local/assets/*.apk
+sg_local/android_root/data/app/**/*.apk
+unidbg_lib/
+tools/
+
+# secrets / accounts / captures
+accounts/
+*.local.json
+kps*.txt
+capture/
+flows*.jsonl
+
+# runtime outputs
+*.log
+classes/
+__pycache__/
+*.pyc
+.DS_Store
